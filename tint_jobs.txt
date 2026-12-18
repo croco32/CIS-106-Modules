@@ -1,0 +1,3 @@
+Johnson,2022 Toyota Camry,Ceramic,35,5,375.00
+Patel,2019 Honda Civic,Carbon,20,7,315.00
+Nguyen,2023 Tesla Model 3,Ceramic,50,4,300.00

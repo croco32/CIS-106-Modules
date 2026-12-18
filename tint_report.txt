@@ -1,0 +1,13 @@
+TINT SHOP JOB REPORT
+===========================================================================
+Customer      Vehicle               Film      Shade  Windows      Price
+---------------------------------------------------------------------------
+Johnson       2022 Toyota Camry     Ceramic     35%        5     375.00
+Patel         2019 Honda Civic      Carbon      20%        7     315.00
+Nguyen        2023 Tesla Model 3    Ceramic     50%        4     300.00
+---------------------------------------------------------------------------
+Number of jobs: 3
+Dyed sales:     $      0.00
+Carbon sales:   $    315.00
+Ceramic sales:  $    675.00
+Total sales:    $    990.00
