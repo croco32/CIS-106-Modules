@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="M2P5"/>
+        <attribute name="authors" value="Bek"/>
+        <attribute name="about" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="price, discountPercent, discountAmount, discountedPrice" type="Real" array="False" size=""/>
+            <output expression='"Enter the price of the item"' newline="True"/>
+            <input variable="price"/>
+            <output expression='"Enter the discount percent as a decimal (ex. 0.10)"' newline="True"/>
+            <input variable="discountPercent"/>
+            <assign variable="discountAmount" expression="price * discountPercent"/>
+            <assign variable="discountedPrice" expression="price - discountAmount"/>
+            <output expression='"Discount amount: $" &amp; ToFixed(discountAmount, 2)' newline="True"/>
+            <output expression='"Discounted price: $" &amp; ToFixed(discountedPrice, 2)' newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

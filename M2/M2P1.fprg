@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="M2P1"/>
+        <attribute name="authors" value="Bek"/>
+        <attribute name="about" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="quantity, pricePerUnit, extendedPrice" type="Real" array="False" size=""/>
+            <output expression='"Enter the quantity"' newline="True"/>
+            <input variable="quantity"/>
+            <output expression='"Enter the price per unit"' newline="True"/>
+            <input variable="pricePerUnit"/>
+            <assign variable="extendedPrice" expression="quantity * pricePerUnit"/>
+            <output expression='"Extended price: $" &amp; ToFixed(extendedPrice, 2)' newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="M2P2"/>
+        <attribute name="authors" value="Bek"/>
+        <attribute name="about" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lastName" type="String" array="False" size=""/>
+            <declare name="hours, payRate, grossPay" type="Real" array="False" size=""/>
+            <output expression='"Enter your last name"' newline="True"/>
+            <input variable="lastName"/>
+            <output expression='"Enter hours worked"' newline="True"/>
+            <input variable="hours"/>
+            <output expression='"Enter pay rate"' newline="True"/>
+            <input variable="payRate"/>
+            <assign variable="grossPay" expression="hours * payRate"/>
+            <output expression='"Last name: " &amp; lastName' newline="True"/>
+            <output expression='"Gross pay: $" &amp; ToFixed(grossPay, 2)' newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

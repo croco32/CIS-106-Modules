@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="M2P3"/>
+        <attribute name="authors" value="Bek"/>
+        <attribute name="about" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="length, width, area, circumference" type="Real" array="False" size=""/>
+            <output expression='"Enter the length of the rectangle"' newline="True"/>
+            <input variable="length"/>
+            <output expression='"Enter the width of the rectangle"' newline="True"/>
+            <input variable="width"/>
+            <assign variable="area" expression="length * width"/>
+            <assign variable="circumference" expression="2 * length + 2 * width"/>
+            <output expression='"Area: " &amp; ToFixed(area, 2)' newline="True"/>
+            <output expression='"Circumference: " &amp; ToFixed(circumference, 2)' newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

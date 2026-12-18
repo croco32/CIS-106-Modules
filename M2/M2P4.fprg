@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="M2P4"/>
+        <attribute name="authors" value="Bek"/>
+        <attribute name="about" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lastName" type="String" array="False" size=""/>
+            <declare name="credits, labFee, tuition" type="Real" array="False" size=""/>
+            <output expression='"Enter your last name"' newline="True"/>
+            <input variable="lastName"/>
+            <output expression='"Enter credits taken"' newline="True"/>
+            <input variable="credits"/>
+            <assign variable="labFee" expression="100"/>
+            <assign variable="tuition" expression="credits * 250 + labFee"/>
+            <output expression='"Last name: " &amp; lastName' newline="True"/>
+            <output expression='"Tuition: $" &amp; ToFixed(tuition, 2)' newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
